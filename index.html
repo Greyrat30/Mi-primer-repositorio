@@ -1,21 +1,16 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Heberlym Perez | Community Manager</title>
-  <link rel="icon" href="images/favicon.png" type="image/png" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heberlym Perez — KH Social</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="canvas" aria-hidden="true">
-    <div class="float f1" style="left:4%;top:6%;"></div>
-    <div class="float f2" style="left:64%;top:8%;"></div>
-  </div>
-
-  <header>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
     <div class="container header-inner">
-      <div class="brand" aria-hidden="false">
+      <div class="brand">
         <h1>Heberlym Perez</h1>
         <span class="role">Community Manager — KH Social</span>
       </div>
@@ -23,166 +18,124 @@
       <nav class="main-nav" aria-label="Navegación principal">
         <ul>
           <li><a href="#sobre-mi">Sobre mí</a></li>
-          <li><a href="#servicios">Servicios</a></li>
           <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#planes">Planes</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
 
-      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">☰</button>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menú">☰</button>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <img src="images/hero-bg.jpg" alt="Heberlym Perez - Community Manager" class="hero-img" />
-      <div class="hero-overlay"></div>
-      <div class="hero-content fade-in" role="region" aria-labelledby="hero-title">
-        <h2 id="hero-title">Heberlym Perez</h2>
-        <p class="subtitle">Community Manager — KH Social</p>
-        <a class="btn" href="https://www.instagram.com/heberlym07/" target="_blank" rel="noopener">Contactame</a>
-      </div>
-    </section>
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio" aria-label="Presentación">
+    <img src="images/capture_1.png" alt="Imagen de presentación de Heberlym Perez, Community Manager" class="hero-img" />
+    <div class="hero-content">
+      <h2>Heberlym Perez</h2>
+      <p class="subtitle">Community Manager — KH Social</p>
+      <a class="btn" href="https://www.instagram.com/heberlym07/" target="_blank" rel="noopener">Contactame</a>
+    </div>
+  </section>
 
-    <section id="sobre-mi" class="sobre-mi section" aria-labelledby="sobre-title">
-      <div class="container">
-        <h2 id="sobre-title">Sobre mí</h2>
-        <p>Soy <strong>Heberlym Perez</strong>, Community Manager y parte de <strong>KH Social</strong>. Junto a Kerla diseñamos y ejecutamos estrategias digitales para pymes y emprendimientos: gestión de redes, creación de contenido, campañas de lanzamiento y análisis de resultados. Nos formamos en Coder House y contamos con certificaciones en Community Management, Publicidad Avanzada y Growth Marketing. Mi enfoque es crear contenido con propósito, identidad visual coherente y resultados medibles.</p>
-      </div>
-    </section>
-
-    <section id="servicios" class="servicios section" aria-labelledby="servicios-title">
-      <div class="container">
-        <h2 id="servicios-title">Servicios</h2>
-        <div class="grid">
-          <div class="card fade-in" tabindex="0">
-            <h3>Gestión de redes sociales</h3>
-            <p>Auditoría, planificación y publicación diaria con estrategia de crecimiento.</p>
-          </div>
-          <div class="card fade-in" tabindex="0">
-            <h3>Creación de contenido</h3>
-            <p>Piezas visuales, reels, carruseles y copies alineados a la voz de la marca.</p>
-          </div>
-          <div class="card fade-in" tabindex="0">
-            <h3>Campañas & Lanzamientos</h3>
-            <p>Estrategias de expectativa, piezas creativas y acompañamiento en todo el proceso.</p>
-          </div>
-          <div class="card fade-in" tabindex="0">
-            <h3>Estrategia y análisis</h3>
-            <p>Reportes, optimización y decisiones basadas en métricas.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="proyectos" class="proyectos section" aria-labelledby="proyectos-title">
-      <div class="container">
-        <h2 id="proyectos-title">Proyectos recientes</h2>
-        <div class="projects-grid">
-          <article class="proyecto-card fade-in" tabindex="0">
-            <img src="images/proyecto1.jpg" alt="Campaña Marca X - calendario y piezas visuales" />
-            <h3>Campaña Marca X</h3>
-            <p>Concepto, calendario y diseño de piezas para impulsar un lanzamiento — +35% engagement en 4 semanas.</p>
-          </article>
-          <article class="proyecto-card fade-in" tabindex="0">
-            <img src="images/proyecto2.jpg" alt="Lanzamiento Producto Y - expectativa y conversión" />
-            <h3>Lanzamiento Producto Y</h3>
-            <p>Serie de publicaciones y estrategia de expectativa — aumento de ventas durante la preventa.</p>
-          </article>
-          <article class="proyecto-card fade-in" tabindex="0">
-            <img src="images/proyecto3.jpg" alt="Gestión de Redes Z - crecimiento y ads" />
-            <h3>Gestión Redes Z</h3>
-            <p>Administración completa y optimización de ads — crecimiento sostenido de audiencia.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="trabajos" class="section" aria-labelledby="trabajos-title">
-      <div class="container">
-        <h2 id="trabajos-title">Trabajos destacados</h2>
-        <div class="grid">
-          <div class="card fade-in" tabindex="0">
-            <h3>Identidad de marca — Café Local</h3>
-            <p>Creación de paleta, piezas y estrategia para aumentar reservas.</p>
-          </div>
-          <div class="card fade-in" tabindex="0">
-            <h3>Reels virales — Marca de ropa</h3>
-            <p>Contenido creativo que potenció el reach orgánico.</p>
-          </div>
-          <div class="card fade-in" tabindex="0">
-            <h3>Campaña de temporada — Tienda online</h3>
-            <p>Plan de expectativa + anuncios segmentados para conversión.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto" class="section" aria-labelledby="contacto-title">
-      <div class="container">
-        <h2 id="contacto-title">Contacto</h2>
-        <p>Podés escribir al email <a href="mailto:managerestrategia@gmail.com">managerestrategia@gmail.com</a> o por WhatsApp al <a href="tel:+542213149517">+54 221 3149517</a> / <a href="tel:+542216014587">+54 221 6014587</a>. También podés enviarme un mensaje por Instagram o Facebook.</p>
-
-        <form class="contact-form" action="https://formspree.io/f/yourformid" method="POST" aria-label="Formulario de contacto">
-          <label for="name">Nombre</label>
-          <input id="name" name="name" type="text" placeholder="Tu nombre" required>
-
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" placeholder="tu@email.com" required>
-
-          <label for="message">Mensaje</label>
-          <textarea id="message" name="message" rows="5" placeholder="Escribí tu mensaje..." required></textarea>
-
-          <button type="submit">Enviar mensaje</button>
-
-          <div class="contact-actions">
-            <a class="btn" href="https://www.instagram.com/heberlym07/" target="_blank" rel="noopener">Instagram</a>
-            <a class="btn" href="https://www.facebook.com/heberlym.perezmacayo" target="_blank" rel="noopener">Facebook</a>
-            <a class="btn" href="https://wa.me/542213149517" target="_blank" rel="noopener">WhatsApp</a>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer role="contentinfo">
+  <!-- ===== SOBRE MÍ ===== -->
+  <section id="sobre-mi" class="section">
     <div class="container">
-      <div class="social" aria-label="Redes sociales">
-        <a href="https://www.instagram.com/heberlym07/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.facebook.com/heberlym.perezmacayo" target="_blank" rel="noopener">Facebook</a>
+      <h2>Sobre mí</h2>
+      <p>
+        Soy <strong>Heberlym Perez</strong>, Community Manager en <strong>KH Social</strong>. 
+        Junto a Kerla diseñamos y ejecutamos estrategias digitales para pymes y emprendimientos: 
+        gestión de redes, creación de contenido, campañas y análisis de resultados. 
+        Uso herramientas como Canva, Meta Business, Metricool y CapCut.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== PROYECTOS ===== -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <h2>Proyectos destacados</h2>
+      <div class="projects-grid">
+        <article class="proyecto-card">
+          <a class="lightbox-trigger" href="images/proyecto1.jpg" data-title="Afl Language Academy — Campaña">
+            <img src="images/proyecto1.jpg" alt="Afl Language Academy — piezas de campaña" />
+          </a>
+          <h3>Afl Language Academy</h3>
+          <p>Campaña completa de redes: estrategia, piezas y calendario. Resultado: +35% engagement en 4 semanas.</p>
+        </article>
+
+        <article class="proyecto-card">
+          <a class="lightbox-trigger" href="images/proyecto2.jpg" data-title="Didi Nails — Lanzamiento">
+            <img src="images/proyecto2.jpg" alt="Didi Nails — lanzamientos y publicaciones" />
+          </a>
+          <h3>Didi Nails</h3>
+          <p>Estrategia de lanzamiento y contenido visual para aumentar reservas y pedidos.</p>
+        </article>
+
+        <article class="proyecto-card">
+          <a class="lightbox-trigger" href="images/proyecto3.jpg" data-title="Carnicería Pichi — Gestión de redes">
+            <img src="images/proyecto3.jpg" alt="Carnicería Pichi — gestión y anuncios" />
+          </a>
+          <h3>Carnicería Pichi</h3>
+          <p>Gestión integral de redes y campañas locales orientadas a conversión.</p>
+        </article>
       </div>
-      <p class="copy">© 2025 KH Social — Kerla & Heberlym. Todos los derechos reservados.</p>
+    </div>
+  </section>
+
+  <!-- ===== PLANES ===== -->
+  <section id="planes" class="section">
+    <div class="container">
+      <h2>Planes</h2>
+      <div class="grid">
+        <div class="card"><h3>Plan Básico</h3><p>Gestión esencial de redes y 12 publicaciones/mes.</p><strong>Consultar</strong></div>
+        <div class="card"><h3>Plan Intermedio</h3><p>Gestión + contenido (20 publicaciones + reels)</p><strong>Consultar</strong></div>
+        <div class="card"><h3>Plan Premium</h3><p>Gestión completa, campañas y análisis mensual</p><strong>Consultar</strong></div>
+      </div>
+      <p class="note">Los precios pueden variar según la estrategia y la cantidad de piezas. Consultá tu presupuesto personalizado.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>Enviame un mensaje por Instagram, Facebook o WhatsApp.</p>
+
+      <div class="contact-actions">
+        <a class="btn" href="https://www.instagram.com/heberlym07/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://www.facebook.com/heberlym.perezmacayo" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn" href="https://wa.me/5492213149517" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+
+      <form class="contact-form" action="https://formspree.io/f/mzzbvqaz" method="POST">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" required />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <p>© 2025 KH Social — Kerla & Heberlym</p>
     </div>
   </footer>
 
-  <script>
-    // Menu toggle with smooth animation
-    const menuBtn = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.main-nav');
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" aria-hidden="true">
+    <div class="lb-inner">
+      <button id="lb-close" aria-label="Cerrar imagen">✕</button>
+      <img id="lb-img" src="" alt="" />
+      <p id="lb-caption"></p>
+    </div>
+  </div>
 
-    menuBtn.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (open) {
-        nav.style.animation = 'slideIn .28s ease forwards';
-      } else {
-        nav.style.animation = 'slideOut .22s ease forwards';
-      }
-    });
-
-    // IntersectionObserver for reveal
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.12 });
-
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-  </script>
-
-  <style>
-    @keyframes slideIn { from { transform: translateY(-8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
-    @keyframes slideOut { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-8px); opacity: 0; } }
-  </style>
+  <script src="scripts/lightbox.js"></script>
 </body>
 </html>
